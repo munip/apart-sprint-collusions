@@ -112,9 +112,7 @@ clab replay runs/swe_free --profile free   # adds the M2 LLM judge
 
 * Both scenarios, all conditions, monitors M0/M1/M3/M4, interventions, Inspect tasks and the
   report pipeline run end to end with scripted agents.
-* The multi-provider LLM path (fallback chains, JSON tool mode, family-separation check) is
-  implemented and unit-tested with Inspect's `mockllm` and fake clients. Real LLM results are pending.
-* M2 (LLM judge) and Petri red-teaming are wired in but pending model access. See `redteam/`.
+* See `paper/` and reports/v1 for summary of observations.
 
 ## Provenance and licences
 
